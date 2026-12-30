@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #ffffff;
+    --bg-blush: #fcf2fa;
+    --bg-plum: #301638;
+    --brand-purple: #8b2c80;
+    --brand-purple-dark: #6d1f64;
+    --brand-magenta: #b82274;
+    --brand-coral: #df3b78;
+    --ink-primary: #221b24;
+    --ink-secondary: #544b57;
+    --ink-muted: #7c7180;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #ffffff;
+    color: #221b24;
+  }
+}
+
+.font-display {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.brand-gradient {
+  background: linear-gradient(120deg, #b82274 0%, #8b2c80 55%, #5d1b57 100%);
+}
+
+.brand-gradient-hover:hover {
+  background: linear-gradient(120deg, #a31c65 0%, #75226b 55%, #491344 100%);
+}
+
+.brand-gradient-soft {
+  background: linear-gradient(135deg, #fcf2fa 0%, #f6e3f4 100%);
+}
